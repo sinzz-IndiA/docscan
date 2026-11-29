@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DocScan Offline</string>
+    <string name="tagline_offline">100% Offline • Ad-Free • Local OCR</string>
+    <string name="scan_document">Scan</string>
+    <string name="pdf_tools">PDF Tools</string>
+    <string name="backup_title">Backup</string>
+    <string name="search_hint">Search titles or OCR text…</string>
+    <string name="no_documents">No documents yet.\nTap Scan or use PDF Tools to get started.</string>
+    <string name="camera_permission_required">Camera permission is required to scan documents.</string>
+</resources>

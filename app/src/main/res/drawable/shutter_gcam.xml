@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <layer-list>
+            <!-- Outer ring -->
+            <item>
+                <shape android:shape="oval">
+                    <size android:width="78dp" android:height="78dp" />
+                    <solid android:color="#00000000" />
+                    <stroke android:width="3dp" android:color="#CCFFFFFF" />
+                </shape>
+            </item>
+            <!-- Pressed inner white circle (slightly inset) -->
+            <item android:bottom="10dp" android:left="10dp" android:right="10dp" android:top="10dp">
+                <shape android:shape="oval">
+                    <solid android:color="#E6FFFFFF" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item>
+        <layer-list>
+            <!-- Outer ring -->
+            <item>
+                <shape android:shape="oval">
+                    <size android:width="78dp" android:height="78dp" />
+                    <solid android:color="#00000000" />
+                    <stroke android:width="3dp" android:color="#FFFFFFFF" />
+                </shape>
+            </item>
+            <!-- Inner solid white circle -->
+            <item android:bottom="7dp" android:left="7dp" android:right="7dp" android:top="7dp">
+                <shape android:shape="oval">
+                    <solid android:color="#FFFFFFFF" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>
